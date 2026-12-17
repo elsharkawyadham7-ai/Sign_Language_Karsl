@@ -1,0 +1,7 @@
+Model,Official test accuracy (%),LOSO signer 01 (%),LOSO signer 02 (%),LOSO signer 03 (%),LOSO overall (%)
+MLP on landmarks (earlier run),99.58,86.35,82.69,92.71,86.97
+LSTM on landmarks only (notebook 07),99.58,83.47,72.3,92.7,82.65
+"Hybrid LSTM, crops + landmarks (notebook 07)",100.0,70.92,61.33,73.2,68.39
+Hand-crop ResNet18 + LSTM (notebook 06),100.0,61.55,45.9,69.13,58.68
+"Grid CNN, full frames (earlier run)",100.0,37.05,28.78,38.79,34.8
+Skeleton CNN + LSTM (this notebook),99.79166666666667,63.24701195219124,67.16122650840751,67.570385818561,65.97175521183591
